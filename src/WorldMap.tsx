@@ -28,7 +28,7 @@ export default function WorldMap() {
       {/* Add animation style */}
       <style>{`
         .blink {
-          animation: blinkAnim 1s infinite alternate;
+          animation: blinkAnim 500ms infinite alternate;
         }
         @keyframes blinkAnim {
           0% { r: 3; opacity: 0.5; }
@@ -76,7 +76,7 @@ export default function WorldMap() {
           return (
             <Marker key={name + category} coordinates={coordinates as [number, number]}>
               <circle
-                r={3}
+                r={5}
                 fill={isActive ? "tomato" : "gray"}
                 stroke="#fff"
                 strokeWidth={1}
