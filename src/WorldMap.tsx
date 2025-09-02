@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { ComposableMap, Geographies, Geography, Marker } from "react-simple-maps";
 
 const geoUrl = "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json";
@@ -74,7 +74,7 @@ export default function WorldMap() {
           const isActive = activeCategory === category;
 
           return (
-            <Marker key={name + category} coordinates={coordinates}>
+            <Marker key={name + category} coordinates={coordinates as [number, number]}>
               <circle
                 r={3}
                 fill={isActive ? "tomato" : "gray"}
